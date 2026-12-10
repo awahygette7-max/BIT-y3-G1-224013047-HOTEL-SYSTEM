@@ -1,0 +1,295 @@
+
+/* =========================================
+   HOTEL FEEDBACK SYSTEM - HOMEPAGE DESIGN
+========================================= */
+
+/* Prevent the homepage from exceeding screen width */
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f6fa;
+}
+
+/* =========================================
+   HEADER
+========================================= */
+
+.navbar {
+    width: 100%;
+    min-height: 70px;
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    background: #17324d;
+    color: white;
+    box-sizing: border-box;
+}
+
+.navbar h2 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+.navbar nav a {
+    color: white;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+/* =========================================
+   HERO SECTION
+========================================= */
+
+.hero {
+    width: 100%;
+    padding: 75px 20px;
+    background: linear-gradient(120deg, #102a43, #1e6091);
+    color: white;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 38px;
+    margin: 0 0 18px;
+}
+
+.hero p {
+    color: white;
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+.hero-btn {
+    display: inline-block;
+    padding: 13px 28px;
+    background: white;
+    color: #102a43;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* =========================================
+   HOTEL SECTION
+========================================= */
+
+.hotels-section {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 55px 25px 65px;
+    box-sizing: border-box;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    color: #102a43;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+/* =========================================
+   HOTEL CARDS GRID
+========================================= */
+
+.hotel-list {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* =========================================
+   INDIVIDUAL HOTEL CARD
+========================================= */
+
+.hotel-card {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    margin: 0;
+    padding: 0 !important;
+    overflow: hidden;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    box-sizing: border-box;
+}
+
+.hotel-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 9px 20px rgba(0, 0, 0, 0.10);
+}
+
+/* =========================================
+   HOTEL IMAGE
+========================================= */
+
+.hotel-image-container {
+    display: block;
+    width: 100% !important;
+    height: 200px !important;
+    max-width: 100%;
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.hotel-image {
+    display: block;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 200px !important;
+    object-fit: cover;
+    object-position: center;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/* =========================================
+   HOTEL INFORMATION
+========================================= */
+
+.hotel-card-content {
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+    overflow-wrap: break-word;
+}
+
+.hotel-card-content h3 {
+    color: #102a43;
+    font-size: 21px;
+    margin: 0 0 14px;
+}
+
+.hotel-location {
+    color: #64748b;
+    margin-bottom: 18px;
+}
+
+.hotel-rating {
+    color: #d97706;
+    margin-bottom: 22px;
+}
+
+.hotel-rating span {
+    color: #64748b;
+    font-size: 13px;
+    font-weight: normal;
+}
+
+.hotel-view-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 12px;
+    background: #102a43;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    box-sizing: border-box;
+}
+
+.hotel-view-btn:hover {
+    background: #1e6091;
+}
+
+.no-hotels {
+    text-align: center;
+    padding: 40px;
+    color: #64748b;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 850px) {
+    .hotel-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 550px) {
+    .navbar {
+        justify-content: center;
+        text-align: center;
+    }
+
+    .navbar nav {
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 55px 18px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hotels-section {
+        padding: 35px 15px;
+    }
+
+    .hotel-list {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .hotel-image-container,
+    .hotel-image {
+        height: 210px !important;
+    }
+}

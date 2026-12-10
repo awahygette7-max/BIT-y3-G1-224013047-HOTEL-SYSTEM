@@ -1,0 +1,271 @@
+
+/* HOTEL DETAILS PAGE */
+
+.hotel-details-page {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 20px 70px;
+}
+
+.hotel-details-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    background: #fff;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.hotel-details-image {
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+}
+
+.hotel-details-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hotel-details-info {
+    padding: 35px;
+}
+
+.details-label {
+    color: #b8860b;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.hotel-details-info h1 {
+    font-size: 32px;
+    margin: 12px 0;
+    color: #222;
+}
+
+.details-location {
+    color: #666;
+    margin-bottom: 18px;
+}
+
+.details-rating {
+    color: #d49b00;
+    font-size: 19px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.details-rating span {
+    color: #777;
+    font-size: 14px;
+    font-weight: normal;
+    margin-left: 8px;
+}
+
+.details-description {
+    color: #555;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.details-feedback-btn {
+    display: inline-block;
+    background: #173b57;
+    color: white;
+    padding: 13px 22px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.details-feedback-btn:hover {
+    background: #b8860b;
+    color: white;
+}
+
+.details-back-link {
+    display: block;
+    margin-top: 18px;
+    color: #173b57;
+    text-decoration: none;
+}
+
+.details-back-link:hover {
+    text-decoration: underline;
+}
+
+/* REVIEWS */
+
+.hotel-reviews-section {
+    margin-top: 65px;
+}
+
+.reviews-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.reviews-heading h2 {
+    font-size: 28px;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.reviews-heading p {
+    color: #666;
+}
+
+.hotel-reviews-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+
+.hotel-review-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #e5e5e5;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.review-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.review-top h3 {
+    color: #222;
+    font-size: 17px;
+    margin-bottom: 5px;
+}
+
+.review-date {
+    color: #888;
+    font-size: 13px;
+}
+
+.review-stars {
+    white-space: nowrap;
+    font-size: 18px;
+}
+
+.star-filled {
+    color: #e4a900;
+}
+
+.star-empty {
+    color: #ccc;
+}
+
+.review-comment {
+    color: #555;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.manager-response {
+    background: #f1f6f9;
+    border-left: 4px solid #173b57;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+.manager-response h4 {
+    color: #173b57;
+    margin-bottom: 8px;
+}
+
+.manager-response p {
+    color: #555;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.awaiting-response {
+    color: #999;
+    font-size: 13px;
+    margin-top: 18px;
+    font-style: italic;
+}
+
+.no-reviews,
+.hotel-not-found {
+    text-align: center;
+    padding: 45px 20px;
+    background: white;
+    border-radius: 10px;
+}
+
+.no-reviews h3,
+.hotel-not-found h1 {
+    margin: 12px 0;
+    color: #222;
+}
+
+.no-reviews p,
+.hotel-not-found p {
+    color: #666;
+}
+
+.reviews-bottom-btn {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.details-back-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+    background: #173b57;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+    .hotel-details-container {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .hotel-details-image {
+        height: 280px;
+    }
+
+    .hotel-details-info {
+        padding: 25px;
+    }
+
+    .hotel-details-info h1 {
+        font-size: 25px;
+    }
+
+    .hotel-reviews-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .hotel-details-page {
+        padding: 25px 12px 45px;
+    }
+
+    .review-top {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
